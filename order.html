@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Order Food</title>
+<link rel="stylesheet" href="style.css">
+
+<script>
+
+function placeOrder(){
+
+var name=document.getElementById("name").value;
+var item=document.getElementById("item").value;
+var qty=document.getElementById("qty").value;
+
+if(name==""){
+alert("Please enter your name");
+return;
+}
+
+alert("Thank you "+name+"! Your order for "+item+" (Qty:"+qty+") is placed.");
+
+}
+
+</script>
+
+</head>
+
+<body>
+
+<header>
+<h1>Order Food</h1>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="menu.html">Menu</a>
+<a href="order.html">Order</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<section>
+
+<input type="text" id="name" placeholder="Enter your name">
+
+<br><br>
+
+<select id="item">
+<option>Idli</option>
+<option>Dosa</option>
+<option>Poori</option>
+<option>Upma</option>
+<option>Vada</option>
+<option>Bonda</option>
+<option>chai</option>
+</select>
+
+<br><br>
+
+<input type="number" id="qty" placeholder="Quantity">
+
+<br><br>
+
+<button onclick="placeOrder()">Place Order</button>
+
+</section>
+
+</body>
+</html>
